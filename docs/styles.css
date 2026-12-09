@@ -261,3 +261,9 @@ h1{max-width:850px;font-size:clamp(3.2rem,7.5vw,6.5rem);line-height:.99;letter-s
 footer{border-top:1px solid var(--line)}
 @media(max-width:900px){.about-section{grid-template-columns:1fr;gap:28px}.about-mark{border-left:0;border-top:1px solid var(--line);min-height:160px}.about-mark img{width:150px}}
 @media(max-width:640px){.hero-grid{padding-top:68px;gap:32px}.brand{width:52px;height:52px}.nav-links{gap:13px}.section{padding-top:70px;padding-bottom:70px}.about-section{gap:22px}.about-mark{min-height:120px}.about-mark img{width:115px}}
+
+.applied-work-section{border-top:1px solid var(--line)}
+.applied-work-section .project-card{min-height:250px}
+.profile-links{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}
+.profile-links a{color:#cbd2d9;font-size:.9rem;text-decoration:none}
+.profile-links a:hover{color:#fff;text-decoration:underline}
